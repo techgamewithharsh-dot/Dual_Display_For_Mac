@@ -1,109 +1,75 @@
-<div align="center">
-  <img src="icon.png" width="150" height="150" style="border-radius:22.5%; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" alt="Dual Monitor For Mac">
-  
-  <br><br>
+# Dual Monitor for Mac — iPhone & iPad Screen Mirroring
 
-  <h1>Dual Monitor For Mac</h1>
+<img src="icon.png" width="140" alt="Dual Monitor for Mac app icon">
 
-  <b>The ultimate zero-lag screen mirroring experience. Turn your iPhone or iPad into a breathtaking 120 FPS, 4K secondary display for your Mac with full Touchscreen & Trackpad Gestures.</b>
+Use an iPhone or iPad as a display companion for your Mac. Dual Monitor for Mac is a screen-mirroring and second-display project with USB and Wi-Fi connection workflows, touch interaction, and trackpad-style gestures.
 
-  <br><br>
+**[Project website](https://techgamewithharsh-dot.github.io/Dual_Display_For_Mac/) · [Mac downloads](https://github.com/techgamewithharsh-dot/Dual_Display_For_Mac/releases) · [Report an issue](https://github.com/techgamewithharsh-dot/Dual_Display_For_Mac/issues)**
 
-  <p>
-    <a href="https://techgamewithharsh-dot.github.io/Dual_Display_For_Mac/"><img src="https://img.shields.io/badge/Website-Live_Now-0A84FF?style=for-the-badge&logo=safari" alt="Website"></a>
-    <a href="https://github.com/techgamewithharsh-dot/Dual_Display_For_Mac/releases/latest"><img src="https://img.shields.io/badge/Download_For_Mac-v1.0.0-238636?style=for-the-badge&logo=apple" alt="Mac App"></a>
-    <img src="https://img.shields.io/badge/App_Store-Coming_Soon-000000?style=for-the-badge&logo=appstore" alt="App Store">
-    <a href="https://github.com/techgamewithharsh-dot"><img src="https://img.shields.io/badge/Developer-Harsh_Paun-FF9500?style=for-the-badge&logo=github" alt="Developer Harsh Paun"></a>
-  </p>
-</div>
+## Download and availability
 
----
+The **v1.0.0** release includes `Dual.Monitor.For.Mac.Installer.dmg`. Download it from the [release page](https://github.com/techgamewithharsh-dot/Dual_Display_For_Mac/releases/tag/v1.0.0).
 
-<br>
+The connection workflow needs **both the Mac host and an iOS client**. The repository currently labels the iOS App Store link as coming soon. Check the project website for client availability before expecting to complete setup.
 
-## 👨‍💻 Developer & Author
+This repository contains the landing page and icon, with the Mac installer distributed through Releases. Native application source code is not included in this checkout.
 
-**Dual Monitor For Mac** is created and actively developed by **[Harsh Paun](https://github.com/techgamewithharsh-dot)**.
+## What the project offers
 
-* **Developer:** Harsh Paun
-* **Website:** [techgamewithharsh-dot.github.io/Dual_Display_For_Mac](https://techgamewithharsh-dot.github.io/Dual_Display_For_Mac/)
-* **GitHub:** [@techgamewithharsh-dot](https://github.com/techgamewithharsh-dot)
+The published product overview describes:
 
----
+| Capability | Intended use |
+| --- | --- |
+| USB connection | A wired display connection between your Mac and iPhone or iPad |
+| Wi-Fi connection | A wireless connection workflow |
+| Direct touch and trackpad gestures | Interact with the Mac from the mobile display |
+| Audio forwarding | Listen to Mac audio on the connected device |
+| Resolution and color controls | Adjust display scaling and appearance |
+| Virtual controller overlay | Use on-screen game controls |
 
-<br>
+Actual resolution, refresh rate, latency, device support, and feature availability depend on the installed builds and hardware. This repository does not include performance benchmarks establishing 4K, 120 FPS, or zero-latency operation.
 
-## ✨ The Magic Behind The Speed
+## Connect your devices
 
-**Dual Monitor For Mac** isn't just another screen mirroring app. It was engineered from the ground up by **Harsh Paun** to bypass the latency of traditional Wi-Fi casting (like AirPlay). 
+Once a compatible iOS client is available:
 
-By utilizing a **custom proprietary rendering engine** (VideoToolbox H.264) combined with an **advanced direct-wired USB tunnel** (`usbmuxd`), it achieves something extraordinary: **True Zero-Perceivable Latency**. 
+1. Download and open the Mac installer from Releases, then follow its installation instructions.
+2. Install the corresponding iOS client using the official link supplied by the project.
+3. Connect the iPhone or iPad by USB, or place both devices on the same Wi-Fi network.
+4. Open the Mac host and the iOS client.
+5. Enter the Mac host's four-digit pairing PIN into the client.
 
-> *"It feels like your iPhone or iPad screen is natively hardwired to your Mac's graphics card."*
+## Gesture reference
 
-<br>
-
-## 🚀 Key Features
-
-| Feature | Description |
-| :--- | :--- |
-| ⚡️ **Zero Latency USB** | Connect via a standard Lightning or USB-C cable. Bypasses spotty Wi-Fi completely for rock-solid stability. |
-| 👆 **Sidecar Direct Touch** | 1:1 Direct Touchscreen mode with 0ms instant click response. Tap buttons, sliders, or windows directly on your iPad screen without dragging a cursor. |
-| 🖐️ **Complete macOS Trackpad Gestures** | Full native support for 2-finger, 3-finger, 4-finger, and 5-finger macOS gestures: Mission Control, App Exposé, Desktop Switch, Launchpad, Smart Zoom, Look Up & Siri. |
-| 🎮 **120 FPS & 4K Ready** | Buttery smooth 120Hz refresh rates on ProMotion displays. Crystal clear resolution scaling. |
-| 🔊 **Background Audio & Lock Screen Support** | Mac audio is forwarded in sync to your iOS device. Includes background keep-alive so audio keeps playing even when your iPhone screen locks or the app is minimized. |
-| 🕹️ **Virtual PS5 Controller Mode** | Built-in customizable PS5 gamepad overlay for playing Mac games directly on your iOS device. |
-| 🎨 **Pro Color Profiles & Scaling** | Live color grading filters (Vivid HDR, Cinema Dark, High Contrast, Warm Display) + Mac resolution scaling (More Space vs Larger Text). |
-| 🔒 **100% Private & Local** | All video and audio streams are localized. No internet required. No cloud servers. No data harvesting. |
-| 🔋 **Battery Efficient** | Utilizes an optimized custom graphics pipeline to keep your device cool and save battery life. |
-
-<br>
-
-## 🖐️ macOS Gesture Reference Guide
+The product documentation describes these mappings; support may vary by build:
 
 | Gesture | Action |
-| :--- | :--- |
-| **1-Finger Tap** | Instant Direct Click at touch location |
-| **1-Finger Drag** | Move window or drag sliders |
-| **2-Finger Scroll** | Smooth pixel-precise trackpad scrolling |
-| **2-Finger Pinch** | Zoom in / Zoom out |
-| **2-Finger Tap** | Secondary / Right-click |
-| **2-Finger Double Tap** | Smart Zoom |
-| **2-Finger Horizontal Swipe** | Navigate Back / Forward (Safari, Finder, Chrome) |
-| **3-Finger Swipe Up** | Mission Control |
-| **3-Finger Swipe Down** | App Exposé |
-| **3-Finger Swipe Left / Right** | Switch Desktops |
-| **3-Finger Double Tap** | Look Up Dictionary definition |
-| **4-Finger Pinch In** | Launchpad |
-| **4-Finger Pinch Out** | Show Desktop |
-| **5-Finger Tap** | Siri |
+| --- | --- |
+| One-finger tap / drag | Click / drag |
+| Two-finger scroll / pinch | Scroll / zoom |
+| Two-finger tap | Right-click |
+| Two-finger double tap | Smart Zoom |
+| Two-finger horizontal swipe | Back / forward |
+| Three-finger swipe up / down | Mission Control / App Exposé |
+| Three-finger swipe left / right | Switch desktops |
+| Three-finger double tap | Dictionary lookup |
+| Four-finger pinch in / out | Launchpad / desktop |
+| Five-finger tap | Siri |
 
-<br>
+## Troubleshooting and feedback
 
-## 📥 How to Install & Connect
+If pairing fails, confirm that both apps are installed, the USB cable supports data, or both devices share the same Wi-Fi network. Reopen both apps and retry pairing.
 
-Because this app utilizes raw Apple system daemons (`usbmuxd`) to achieve its zero-latency USB speeds, the Mac Host app cannot be distributed on the Mac App Store (which requires strict sandboxing). It is split into two halves:
+When [reporting a problem](https://github.com/techgamewithharsh-dot/Dual_Display_For_Mac/issues), include Mac and iOS device models, operating-system versions, app versions, USB or Wi-Fi connection type, and steps to reproduce. Do not post the pairing PIN.
 
-### 1. The Mac Host (Server)
-1. Go to the [Releases page](https://github.com/techgamewithharsh-dot/Dual_Display_For_Mac/releases).
-2. Download the latest `DualMonitorForMac.dmg`.
-3. Open the `.dmg` and drag the app into your **Applications** folder.
+## Landing page development
 
-### 2. The iOS Client (Display)
-1. Download **Dual Monitor For Mac** from the iOS App Store. *(Link coming soon)*
+Open [index.html](index.html) locally, or serve this directory with:
 
-### 3. Start Mirroring!
-- Connect your iPhone or iPad to your Mac using a USB cable (or connect to the same Wi-Fi network).
-- Open the app on your Mac (look for the icon in your top menu bar).
-- Open the app on your iOS device.
-- Enter the **4-digit security PIN** displayed on your Mac into your iPhone.
-- **Enjoy your ultra-fast secondary display!**
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
+```
 
-<br>
+Visit **http://localhost:8080** to preview the marketing page. This does not launch the native mirroring app.
 
----
-
-<div align="center">
-  <p><b>Designed & Developed by Harsh Paun ❤️ for Apple Ecosystem Power Users</b></p>
-  <p><a href="https://techgamewithharsh-dot.github.io/Dual_Display_For_Mac/">Visit the Official Landing Page by Harsh Paun</a></p>
-</div>
+Created by [Harsh Paun](https://github.com/techgamewithharsh-dot).
